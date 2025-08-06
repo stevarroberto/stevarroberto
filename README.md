@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello! 👋<br><br>I'm Stevar Roberto-Antonio, a second-year Bachelor's student at UBB, specializing in Statistics and Economic Forecasting. My goal is to enhance my analytical skills and contribute to impactful projects in data analysis, statistics, and machine learning. 📊🤖<br><br>I'm passionate about uncovering insights from data, solving complex problems, and continuously expanding my knowledge in this field.<br><br>Beyond academics, I enjoy traveling, exploring new cultures, and working on personal growth. 🌍<br><br>Excited to explore opportunities where I can apply my skills, learn, and make meaningful contributions!
+Final-year Statistics student at UBB, with hands-on experience in data analysis, clustering, and market research. I’m passionate about turning complex data into clear insights and building practical solutions using statistics and machine learning. Curious by nature and always eager to learn, I enjoy working on real-world projects that have measurable impact.
 
 
 ## 🌐 Socials:
